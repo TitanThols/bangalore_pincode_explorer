@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  --bg: #0a0a0f;
+  --surface: #13131a;
+  --surface2: #1c1c27;
+  --border: #2a2a3d;
+  --accent: #0581c4;
+  --accent2: #7c3aed;
+  --text: #f0f0f5;
+  --muted: #9ca3af;
+  --success: #22c55e;
+  --error: #ef4444;
+  --font-head: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-head);
+  min-height: 100vh;
+  background-image: radial-gradient(
+      ellipse at 20% 10%,
+      rgba(5, 129, 196, 0.06) 0%,
+      transparent 50%
+    ),
+    radial-gradient(
+      ellipse at 80% 80%,
+      rgba(124, 58, 237, 0.04) 0%,
+      transparent 50%
+    );
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: var(--surface);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 2px;
+}
+
+button {
+  cursor: pointer;
+  font-family: var(--font-head);
+}
+
+input {
+  font-family: var(--font-mono);
+}
